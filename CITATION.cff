@@ -1,11 +1,18 @@
 cff-version: 1.2.0
-message: "If you use BAMPS, please cite the software release and associated publication."
+message: "Please cite the software version you used."
 title: "BAMPS: Bacterial AMR Modelling and Prediction Suite"
 type: software
 authors:
   - family-names: Pascoe
     given-names: Ben
-version: 0.1.0
-date-released: 2026-08-26
+    orcid: "https://orcid.org/0000-0001-6376-5121"
+  - family-names: Mourkas
+    given-names: Evangelos
+    orcid: "https://orcid.org/0000-0002-7411-4743"
+  - family-names: Goforth
+    given-names: Madison Paige
 repository-code: "https://github.com/Benizao1980/BAMPS"
+version: "0.1.0"
 license: GPL-3.0-only
+date-released: 2026-12-11
+doi: "10.5281/zenodo.25107746"

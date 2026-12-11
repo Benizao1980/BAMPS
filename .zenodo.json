@@ -1,0 +1,20 @@
+{
+  "title": "BAMPS: Bacterial AMR Modelling and Prediction Suite",
+  "description": "Source-only research release of BAMPS.",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "license": "GPL-3.0-only",
+  "creators": [
+    {
+      "name": "Pascoe, Ben",
+      "orcid": "0000-0001-6376-5121"
+    },
+    {
+      "name": "Mourkas, Evangelos",
+      "orcid": "0000-0002-7411-4743"
+    },
+    {
+      "name": "Goforth, Madison Paige"
+    }
+  ]
+}
