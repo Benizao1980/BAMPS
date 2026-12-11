@@ -25,12 +25,12 @@ See the [quickstart](docs/quickstart.md), [input formats](docs/input_formats.md)
 
 ## Installation
 
-Python 3.10+ is recommended. The repository provides source scripts and dependency specifications. The editable-install command below is retained from the development documentation; the published v0.1.0 archive is source-only, and an executable installed package has not yet been verified. See [requirements.txt](requirements.txt) and [environment.yml](environment.yml).
+Python 3.10+ is recommended. The repository provides source scripts and dependency specifications. Install dependencies in the environment below, then run the scripts from the source checkout. The published v0.1.0 archive is source-only. See [requirements.txt](requirements.txt) and [environment.yml](environment.yml).
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-pip install -e .
+python -m pip install -r requirements.txt
 ```
 
 For AMRFinderPlus feature extraction, install NCBI AMRFinderPlus separately and ensure `amrfinder` is available on `$PATH`.
