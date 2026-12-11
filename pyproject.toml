@@ -9,7 +9,11 @@ description = "Bacterial AMR Modelling and Prediction Suite"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "GPL-3.0-only"}
-authors = [{name = "Ben Pascoe"}]
+authors = [
+  {name = "Ben Pascoe"},
+  {name = "Evangelos Mourkas"},
+  {name = "Madison Paige Goforth"},
+]
 dependencies = [
   "joblib>=1.3",
   "numpy>=1.24",

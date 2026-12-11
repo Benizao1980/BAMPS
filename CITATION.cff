@@ -6,6 +6,11 @@ authors:
   - family-names: Pascoe
     given-names: Ben
     orcid: "https://orcid.org/0000-0001-6376-5121"
+  - family-names: Mourkas
+    given-names: Evangelos
+    orcid: "https://orcid.org/0000-0002-7411-4743"
+  - family-names: Goforth
+    given-names: Madison Paige
 repository-code: "https://github.com/Benizao1980/BAMPS"
 version: "0.1.0"
 license: GPL-3.0-only
