@@ -3,6 +3,7 @@
 **Bacterial AMR Modelling and Prediction Suite**
 
 [![Release](https://img.shields.io/badge/release-v0.1.0-blue)](https://github.com/Benizao1980/BAMPS/releases/tag/v0.1.0)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25107745.svg)](https://doi.org/10.5281/zenodo.25107745)
 
 BAMPS is a collection of research software scripts developed in the context of bacterial population genomics and antimicrobial resistance research.
 
@@ -28,9 +29,9 @@ Historical manuscript-specific code and execution provenance are maintained sepa
 
 Ben Pascoe, Evangelos Mourkas and Madison Paige Goforth.
 
-Pascoe, B., Mourkas, E., & Goforth, M. P. (2026). *BAMPS: Bacterial AMR Modelling and Prediction Suite* (v0.1.0) [Research software]. GitHub. [Published release](https://github.com/Benizao1980/BAMPS/releases/tag/v0.1.0).
+Pascoe, B., Mourkas, E., & Goforth, M. P. (2026). *BAMPS: Bacterial AMR Modelling and Prediction Suite* (v0.1.0) [Research software]. Zenodo. [10.5281/zenodo.25107746](https://doi.org/10.5281/zenodo.25107746). [Published release](https://github.com/Benizao1980/BAMPS/releases/tag/v0.1.0).
 
-The version-specific Zenodo DOI will be added after verification. See [CITATION.cff](CITATION.cff).
+Version DOI: [10.5281/zenodo.25107746](https://doi.org/10.5281/zenodo.25107746). See [CITATION.cff](CITATION.cff).
 
 ## Licence
 
